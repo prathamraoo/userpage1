@@ -1,0 +1,31 @@
+body {
+  margin: 0;
+  background: radial-gradient(circle at center, #403a32, #0f0f0f);
+  font-family: "Poppins", sans-serif;
+  color: white;
+}
+
+.hero {
+  height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 600px 1fr;
+  align-items: center;
+  padding: 80px;
+}
+
+.hero img {
+  width: 100%;
+  border-radius: 30px;
+  box-shadow: 0 40px 100px rgba(0,0,0,0.6);
+}
+
+.left h1,
+.right h1 {
+  font-size: 80px;
+  font-weight: 800;
+}
+
+.desc {
+  margin-top: 30px;
+  color: #ccc;
+}

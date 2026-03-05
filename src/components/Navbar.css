@@ -1,0 +1,112 @@
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  height: auto;
+  min-height: 70px;
+  padding: 20px 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  backdrop-filter: blur(20px) saturate(180%);
+  background: linear-gradient(135deg, rgba(0,0,0,0.7), rgba(0,0,0,0.4));
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  z-index: 1000;
+  font-family: 'Montserrat', 'Helvetica Neue', sans-serif;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+.nav:hover {
+  background: linear-gradient(135deg, rgba(0,0,0,0.8), rgba(0,0,0,0.5));
+}
+
+.nav .nav-links {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+.nav .nav-links a {
+  color: rgba(255,255,255,0.95);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 15px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.nav .nav-links a::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1), transparent);
+  transition: left 0.5s ease;
+}
+
+.nav .nav-links a:hover::before {
+  left: 100%;
+}
+
+.nav .nav-links a:hover {
+  color: white;
+  background: rgba(255,255,255,0.1);
+  transform: translateY(-1px);
+}
+
+.nav .nav-right {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav .contact-info {
+  color: rgba(255,255,255,0.9);
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+}
+
+.nav .login-btn {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 10px 20px;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(102,126,234,0.3);
+}
+
+.nav .login-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102,126,234,0.4);
+  background: linear-gradient(135deg, #764ba2, #667eea);
+}
+
+.nav .register-btn {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 10px 20px;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #22c1c3, #fdbb2d);
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(34,193,195,0.3);
+}
+
+.nav .register-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(34,193,195,0.4);
+  background: linear-gradient(135deg, #fdbb2d, #22c1c3);
+}
